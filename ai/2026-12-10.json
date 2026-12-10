@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-10",
+  "items": [
+    {
+      "dot": "🟡",
+      "title": "🟡 OpenAI 用 AI 追漏洞影响范围",
+      "lead": "OpenAI 说他们和 Searchlight Cyber 用 AI 查清了一个 .NET 漏洞波及哪些产品，微软已发布补丁。",
+      "paragraphs": [
+        "安全研究员用 AI 在 Windows 的 .NET 里挖出一个漏洞，OpenAI 说他们随后用 Codex 查影响范围：同一段代码，Exchange 邮件服务器和 SharePoint 用法不同，风险也不同。",
+        "实测下来，Exchange 上攻击者不用登录就能远程执行代码；SharePoint 上得先有一个能改内容的账号。管着两套系统的人，先补哪台完全不一样。",
+        "漏洞已和发现方一起报给微软，补丁也发了。OpenAI 说这类发现会越来越多，正把模型开放给更多安全研究者。落到小公司手上，可能就是一个要尽快装的更新。"
+      ],
+      "term": "远程代码执行（RCE）：不用登录、隔着网络就能让别人的服务器跑起攻击者写的程序。",
+      "link": "https://openai.com/index/vulnerability-response-with-ai",
+      "source": "OpenAI"
+    },
+    {
+      "dot": "🟡",
+      "title": "不许用 Claude 破解加密算法",
+      "lead": "Anthropic 修改使用政策，禁止用户拿 Claude 研究新的破译加密方法。",
+      "paragraphs": [
+        "加密就像给信息上锁，网页的 HTTPS、银行卡和聊天记录都靠它。Anthropic 说，从今天起，用户不能拿 Claude 去研究新的破译方法。",
+        "具体被禁的是开发新的或改良过的破解手段，以及求解加密安全性所依赖的那些数学难题。",
+        "普通人大概感受不到变化，正常用 Claude 写东西、查资料不受影响；做安全研究的人则要先看看自己的活儿会不会违反新政策。"
+      ],
+      "term": "密码分析（cryptanalysis）：专门研究怎么破解加密，以及检验加密够不够结实的学问。",
+      "link": "https://simonwillison.net/2026/Dec/8/anthropic/",
+      "source": "Simon Willison"
+    }
+  ]
+}
