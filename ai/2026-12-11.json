@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-11",
+  "items": [
+    {
+      "dot": "🟢",
+      "title": "AlphaFold 帮你画出细胞的开关线路",
+      "lead": "DeepMind 的新模型能预测哪个激酶去关哪个蛋白，把生物学家要做的实验候选砍掉约三分之二。",
+      "paragraphs": [
+        "激酶像细胞里的开关，给目标蛋白贴上磷酸标签，决定细胞该生长、分裂还是修 DNA。但哪个激酶管哪个位点，超过 95% 至今仍是空白。",
+        "12 月 10 日 DeepMind 发布 AlphaFold Kinome，能预测激酶怎么和整条目标蛋白在三维空间里对接。按他们的评测，已知激酶平均能排进前 12 名，候选一共有 372 个。",
+        "这意味着要验证的实验对象从三十多个缩到十几个。模型还会标出没把握的位点，建议先放一放，免得白做实验。预测数据已放进 AlphaFold 数据库。"
+      ],
+      "term": "激酶：一种给别的蛋白质贴上磷酸标签、从而把它打开或关掉的酶。",
+      "link": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "source": "Google DeepMind"
+    },
+    {
+      "dot": "🟡",
+      "title": "AI自己写代码解出分子结构",
+      "lead": "OpenAI 称，其新模型能自己写代码，从冷冻电镜数据还原分子结构，精度接近专家。",
+      "paragraphs": [
+        "科学家想看清一个蛋白质长什么样，会把它冻进薄冰，用电子显微镜拍下成千上万张模糊的二维照片，再从噪音里算出三维结构。",
+        "这活儿过去靠专家反复调参数，一做就是几周。OpenAI 说，GPT-6.2 Astra 不用现成软件，自己写代码，几小时就出结果，精度接近专家。",
+        "他们和 Ligo Biosciences 做了 100 个任务的测试集，涵盖病毒、核糖体等分子；数字来自 OpenAI 公布的一份预印本。看清新药靶点的结构，正是药物研发很靠前的一步。"
+      ],
+      "term": "冷冻电镜：把分子冻在薄冰里，用电子显微镜拍照，再靠计算还原三维结构的技术。",
+      "link": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+      "source": "OpenAI"
+    }
+  ]
+}
