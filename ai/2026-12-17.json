@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-17",
+  "items": [
+    {
+      "dot": "🟢",
+      "title": "谷歌发布 Gemini 决策模型 2",
+      "lead": "谷歌的 Gemini Decision 2 不写文章，只回答问题并给出分数，价格没变，速度和准确率都有提升。",
+      "paragraphs": [
+        "谷歌发布 Gemini Decision 2。它不写文章，只回答问题：把文字、图片、音频、视频或 PDF 连同一串固定问题放进去，它一步返回每个选项的概率分数。谷歌说它在决策模型榜单上得 79 分，并列第一。",
+        "打个比方：生成式模型像请人写读后感，你得等它一个字一个字往外蹦；决策模型像一张涂好的答题卡，直接告诉你“这单是不是广告”“这段视频有没有火”。谷歌说接口延迟在 120 到 170 毫秒。",
+        "价格是输入每百万 token 收 0.1 美元，输出不收费；同一份输入问上百个问题也只按一次计费。你可以在 Google AI Studio 免费试用，企业版也开放了公开预览。",
+        "跟你的关系是：可以省掉自己训练的小分类器。给内容打标签、把客服录音分流、检查合同有没有签名，一条请求就够。谷歌自家的 YouTube 和购物搜索也用它做筛选排序。"
+      ],
+      "term": "决策模型：不逐字生成文字，只对你预先定好的问题直接返回每个选项的概率分数。",
+      "image": "ai/img/2026-12-17-0.jpg",
+      "link": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+      "source": "Google DeepMind"
+    },
+    {
+      "dot": "🟢",
+      "title": "谷歌发布能边看边聊的语音模型",
+      "lead": "谷歌推出 Gemini Live 1 和 Gemini Live Duplex 1，重点是可以同时看、听、说，今天就能在 AI Studio 和 Gemini 应用里试用。",
+      "paragraphs": [
+        "平时用语音助手，你得等它说完再开口；不小心插一句“嗯”，它还可能直接停掉。谷歌这次发布两个模型：Gemini Live 1 面向大规模语音服务，支持 70 多种语言，也能理解屏幕内容；Duplex 1 则主打实时协作。",
+        "Duplex 1 更像一起聊天的人：你说话时它会用“嗯”“对”接话，发现你跑偏了还会主动插嘴；开着摄像头时，它边讲边继续看画面。谷歌称，它在 Artificial Analysis 等实时对话榜单上排到第一。",
+        "对普通人来说，Gemini Live 1 今天就能在 Gemini 应用里试用，开发者也可以在 Google AI Studio 试两个模型。它让“随时打断、边看边聊”更接近真人，但中文表现和复杂任务体验，还是自己试最直接。",
+        "原文链接：https://deepmind.google/discover/blog/pushing-the-frontier-of-natural-conversations-with-gemini-live-1-and-gemini-live-duplex-1/ 。圆点说明：标题前的圆点只表示可靠程度，🟢是可自行验证或多方证实，🟡是只有当事方说法，🔴是传闻。它方便你判断来源，不是内容质量评分。"
+      ],
+      "term": "全双工：AI 能一边听、一边说、一边看，不用等你讲完再轮到自己。",
+      "image": "ai/img/2026-12-17-1.jpg",
+      "link": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "source": "Google DeepMind"
+    },
+    {
+      "dot": "🟡",
+      "title": "谷歌发布网络安全专用模型 Titanium",
+      "lead": "谷歌 DeepMind 推出专做网络防御的 Gemini Titanium，目前只开放给通过审核的合作方，公布的成绩来自谷歌自家团队与合作伙伴的测试。",
+      "paragraphs": [
+        "攻击者已经开始用 AI 智能体自动找漏洞、发起攻击，防守方光靠老办法不太跟得上。谷歌 DeepMind 因此推出 Gemini Titanium，主打网络防御，目前只开放给通过审核的合作方。",
+        "谷歌给出的测试数据来自自家团队和合作伙伴：Chrome 安全团队用它找出 140 个此前未知的漏洞，验证出的数量是同类模型的 5 倍；安全公司 Wiz 的 AI 渗透测试工具接入后，15 分钟就找到一条绕过代理、直通云端的路。",
+        "更让人注意的是，五名安全研究员用它在 48 小时内报出 100 多个零日漏洞。能找漏洞也意味着能被拿来攻击，所以谷歌把它放进审查更严的 Fairwind Beacon 计划，只给关键基础设施运营方、政府红队和安全研究机构。",
+        "对普通人来说，你基本用不到这个模型，但这类工具会先在 Chrome 和云服务上找洞、修洞，你每天用的浏览器和网盘会因此修得更快，这才是跟大家真正相关的地方。",
+        "原文：Google DeepMind 博客《Advancing frontier cyber defense with Gemini Titanium》"
+      ],
+      "term": "零日漏洞：厂商还不知道、因此暂时没有补丁的安全漏洞。",
+      "image": "ai/img/2026-12-17-2.jpg",
+      "link": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+      "source": "Google DeepMind"
+    },
+    {
+      "dot": "🟢",
+      "title": "给AI更多算力，数学解题还没到顶",
+      "lead": "Epoch AI 花约 450 万美元把模型答题预算放大 32 倍，发现钱还能换来更多解出的题，但等来一个更强的模型，更划算。",
+      "paragraphs": [
+        "Epoch AI 挑了 68 道 Erdős 留下的公开难题，人类解出其中任何一道都够发一篇顶刊。他们把每题预算从 300 美元放大 32 倍（GPT-6 Astra 每题可花 9600 美元），总共花掉约 450 万美元，钱分三种花法：独立试 32 次、一口气想很久、32 个模型组队。",
+        "结果是：独立试 32 次在每题 1500–2500 美元后就基本涨不动了；组队和长时间思考撑到预算上限都没有见顶，每多花十倍钱，多解出的题数大致还在同一条线上。32 个模型组队解出 25% 的题，跟单个模型连续想三周、花同样的钱打平。",
+        "跟你的关系：等 75 天上线更新的 GPT-6.2 Astra，每题只花 300 美元就解出 12%，超过老模型花 9600 美元的成绩；同一道题每次花费还会相差 2–10 倍，预算要留余量。他们解出的 6 道此前没有发表解答的题，都在 Lean 里逐条验证过。"
+      ],
+      "term": "推理算力：模型答题那一刻消耗的计算量，这里直接用 API 账单上的美元金额来衡量。",
+      "image": "ai/img/2026-12-17-3.jpg",
+      "link": "https://epoch.ai/publications/inference-scaling-research-mathematics",
+      "source": "Epoch AI"
+    }
+  ]
+}
